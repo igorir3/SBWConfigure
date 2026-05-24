@@ -1,5 +1,5 @@
 # SBWConfigure
-A simple mod that interferes with SBW to add a couple of features that are often missing when creating modpacks or PvE games
+A simple mod that interferes with SBW to add a couple of features which are missing when creating modpacks or PvE games
 
 Download, open your config, and edit as much as you like!
 

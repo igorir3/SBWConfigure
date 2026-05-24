@@ -1,0 +1,20 @@
+{
+  "required": true,
+  "minVersion": "0.0.1",
+  "package": "com.igorir3.sbwconfigure.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "GunEventHandlerMixin",
+    "GunItemMixin",
+    "VehicleDataMixin",
+    "HeatBarOverlayMixin",
+    "GunPerkMixin",
+    "HeadshotMixin",
+    "VehicleEngineUtilsMixin"
+  ],
+  "client": [],
+  "server": [],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
